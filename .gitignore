@@ -1,0 +1,7 @@
+# hasil kompilasi
+build/
+target/
+*.class
+
+# tangkapan layar, tidak dibutuhkan untuk menjalankan aplikasi
+hasil/tampilan_*.png
