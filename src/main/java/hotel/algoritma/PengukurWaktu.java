@@ -6,10 +6,10 @@ import hotel.data.Reservasi;
 //
 // Satu pencarian bisa selesai dalam beberapa nanodetik, sedangkan jam sistem di Windows
 // hanya teliti sampai 100 nanodetik. Karena itu pencarian diulang sampai total waktunya
-// minimal 0,1 milidetik, lalu total itu dibagi banyaknya ulangan.
+// minimal 0,4 milidetik, lalu total itu dibagi banyaknya ulangan.
 public final class PengukurWaktu {
 
-    private static final long DURASI_MINIMAL = 100_000;
+    private static final long DURASI_MINIMAL = 400_000;
     private static final long DURASI_PEMANASAN = 100_000_000;
     private static final int BANYAK_UKUR = 51;
 
