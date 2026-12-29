@@ -6,7 +6,7 @@ Tugas Besar Analisis Kompleksitas Algoritma, soal nomor 21, kelas SE-49-01.
 |---|---|
 | Grace Jessica (ketua) | 103022530030 |
 | Nadya Marifatin Imran | 103022500121 |
-| M. Ezra Firsyabani | 103022400013 |
+| M. Ezra Firsyabani N. | 103022400013 |
 
 ## Menjalankan
 
@@ -50,5 +50,7 @@ sebuah negara (`cariSemua`), sedangkan tab **Pengujian** mencari *satu* reservas
 | | `UjiKebenaran` | Uji kebenaran otomatis |
 | `tampilan` | `JendelaUtama`, `TabPencarian`, `TabPengujian` | Jendela dan kedua tabnya |
 | | `PanelGrafik`, `PenyimpanHasil`, `Gaya` | Grafik; penyimpan CSV dan PNG; warna dan huruf |
+
+Laporan dan poster ada di folder `laporan`, hasil pengujian di folder `hasil`.
 
 Dataset: https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
